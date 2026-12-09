@@ -8,6 +8,8 @@ const experience = [
 		endDate: "Present",
 		location: "Pfäffikon, Switzerland (Remote)",
 		description: [
+			"Developed an AI agent workflow in Transact with LangGraph and LangChain that executes transactions directly from user wallets on Hedera through Hedera's agentic MCP tooling.",
+			"Developed a QA agent that picks up tasks directly from Jira and runs tests against each completed task, automating verification of delivered work.",
 			"Build NestJS and TypeScript backend services for Hedera Hashgraph products, connecting Distributed Ledger Technology (DLT) operations to production APIs for enterprise clients.",
 			"Developed an internal employee time and cost tracking tool on AWS DynamoDB with a microservices architecture, serving 200+ employees and processing 10,000+ monthly time entries with sub-second query performance and cutting manual reconciliation effort by ~70%.",
 			"Took end-to-end ownership of 2 products: Transact and THA Academy, driving architecture decisions, feature delivery, and cross-team coordination from design through production.",

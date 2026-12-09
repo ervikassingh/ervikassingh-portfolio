@@ -26,9 +26,9 @@ const skillStripItems = [...languages, ...tools];
 
 export default function Home() {
 	const featuredSlugs = [
+		"support-desk-agent",
 		"agent-orchestration",
 		"custom-ai-agent",
-		"prompt-relay-landing",
 	];
 
 	const featuredProjects = featuredSlugs
@@ -61,11 +61,11 @@ export default function Home() {
 						style={{ animationDelay: "0.5s" }}
 					>
 						<h2 className="text-lg leading-relaxed text-fg-muted">
-							Senior backend engineer with{" "}
+							AI engineer with{" "}
 							<span className="font-medium tracking-wide text-fg-secondary">
 								6+ years of experience
 							</span>{" "}
-							building NestJS systems, distributed APIs, and agentic AI.
+							building LLM agents, MCP integrations, RAG systems, and production backends.
 						</h2>
 					</div>
 

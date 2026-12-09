@@ -10,6 +10,11 @@ const languages = [
 		link: "https://www.typescriptlang.org/",
 	},
 	{
+		name: "Python",
+		icon: "https://cdn.simpleicons.org/python",
+		link: "https://www.python.org/",
+	},
+	{
 		name: "SQL",
 		icon: "https://api.iconify.design/mdi/database-search.svg",
 		link: "https://en.wikipedia.org/wiki/SQL",

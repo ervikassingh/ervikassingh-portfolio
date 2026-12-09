@@ -1,0 +1,30 @@
+---
+title: local-models
+description: Run, fine-tune, and RL-train Hugging Face models locally with transformers, TRL, and PEFT (LoRA): inference, supervised fine-tuning, GRPO with a verifiable math reward, adapter merge and Hub export, and MLX on Apple Silicon.
+repository: ervikassingh/local-models
+date: 2026-10-01
+published: true
+---
+
+## Overview
+
+Local Models is a hands-on toolkit for running, fine-tuning, and reinforcement-learning-training Hugging Face models on a personal machine. It was developed on an Apple Silicon Mac using the PyTorch MPS backend, and the same code runs on CUDA GPUs or CPU.
+
+## Key Features
+
+- **Inference**: Chat and generation scripts built on `transformers`
+- **Supervised Fine-Tuning**: LoRA SFT with `trl.SFTTrainer` and `peft`
+- **Reinforcement Learning**: GRPO training with a verifiable math reward via `math-verify`
+- **Merge and Export**: Merge LoRA adapters, push to the Hugging Face Hub, convert to GGUF for llama.cpp
+- **MLX**: Mac-native fast inference and LoRA fine-tuning with `mlx-lm`
+
+## Technologies Used
+
+- **Python, PyTorch (MPS / CUDA)** - Core runtime
+- **Hugging Face transformers, TRL, PEFT** - Training stack
+- **MLX** - Apple Silicon inference and fine-tuning
+- **Poetry** - Dependency management
+
+## Repository
+
+[github.com/ervikassingh/local-models](https://github.com/ervikassingh/local-models)
