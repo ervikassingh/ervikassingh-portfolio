@@ -6,15 +6,15 @@ import { ThemeProvider } from "./components/ui/theme-provider";
 
 export const metadata: Metadata = {
 	title: {
-		default: "Vikas Singh | Senior Backend Engineer",
+		default: "Vikas Singh | AI Engineer",
 		template: "%s | ervikassingh.com",
 	},
 	description:
-		"Portfolio of Vikas Singh, a senior backend engineer with 6+ years of experience building NestJS systems, distributed APIs, and agentic AI.",
+		"Portfolio of Vikas Singh, an AI engineer with 6+ years of experience building LLM agents, MCP integrations, RAG systems, and production backends.",
 	openGraph: {
-		title: "Vikas Singh | Senior Backend Engineer",
+		title: "Vikas Singh | AI Engineer",
 		description:
-			"Portfolio of Vikas Singh, a senior backend engineer building NestJS systems, distributed APIs, and agentic AI.",
+			"Portfolio of Vikas Singh, an AI engineer building LLM agents, MCP integrations, RAG systems, and production backends.",
 		url: "https://ervikassingh.com",
 		siteName: "Vikas Singh Portfolio",
 		locale: "en-US",

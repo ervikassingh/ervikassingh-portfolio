@@ -1,0 +1,36 @@
+---
+title: support-desk-agent
+description: Customer support agent built on LangGraph with MCP order tools, hybrid RAG over ingested help-center documents, and human-in-the-loop approval for refunds and emails, with runs checkpointed in Postgres so approvals survive restarts. Includes RAG and agent evals.
+repository: ervikassingh/support-desk-agent
+date: 2026-11-01
+published: true
+---
+
+## Overview
+
+Support Desk Agent is a customer support agent for a fictional store. It answers policy questions from ingested help-center documents, looks up orders through MCP tools, and drafts refunds and emails. Anything that spends money or contacts a customer pauses for a human to approve. Paused runs are checkpointed in Postgres, so a pause can last days and survive a restart.
+
+## Key Features
+
+- **LangGraph Agent**: Conversation graph with routing and human-in-the-loop interrupts, checkpointed in Postgres
+- **Human Approval Guardrails**: Refunds and customer emails require an approve, edit, or reject decision; approvals are signed by the agent and verified by the API
+- **MCP Tools**: Order lookup and refund tools hosted by the NestJS API at `/mcp` and authenticated with a token
+- **Hybrid RAG**: Document parsing, chunking, embeddings, and vector plus BM25 search on ParadeDB (pgvector), with latest-upload-wins conflict handling
+- **Evals**: RAG evals (retrieval, answer quality, LLM judge) and agent evals runnable from the API
+- **Full Web UI**: Chat with saved threads, Orders, Documents, Approvals queue and history, and Evals pages
+
+## Architecture
+
+Four services: a Next.js 15 web app, a NestJS BFF that is the only browser-facing API, a Python FastAPI LangGraph agent service, and a Python FastAPI RAG service. Postgres (ParadeDB) holds checkpoints, chunks, and orders; Redis carries the ingest queue; all model calls go through OpenRouter with optional LangSmith tracing.
+
+## Technologies Used
+
+- **Python, FastAPI, LangGraph** - Agent and RAG services
+- **NestJS, Prisma** - BFF API and MCP server
+- **Next.js** - Web frontend
+- **ParadeDB (Postgres, pgvector, BM25), Redis** - Storage, search, and ingest queue
+- **OpenRouter, LangSmith** - Model gateway and tracing
+
+## Repository
+
+[github.com/ervikassingh/support-desk-agent](https://github.com/ervikassingh/support-desk-agent)

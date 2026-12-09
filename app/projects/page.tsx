@@ -23,7 +23,7 @@ export default async function ProjectsPage() {
 	}, {} as Record<string, number>);
 
 	const featured = allProjects.find(
-		(project) => project.slug === "agent-orchestration",
+		(project) => project.slug === "support-desk-agent",
 	);
 	const top2 = allProjects.find((project) => project.slug === "custom-ai-agent");
 	const top3 = allProjects.find((project) => project.slug === "prompt-relay-landing");

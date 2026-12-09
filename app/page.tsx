@@ -26,9 +26,9 @@ const skillStripItems = [...languages, ...tools];
 
 export default function Home() {
 	const featuredSlugs = [
+		"support-desk-agent",
 		"agent-orchestration",
 		"custom-ai-agent",
-		"prompt-relay-landing",
 	];
 
 	const featuredProjects = featuredSlugs
@@ -61,11 +61,11 @@ export default function Home() {
 						style={{ animationDelay: "0.5s" }}
 					>
 						<h2 className="text-lg leading-relaxed text-fg-muted">
-							Senior backend engineer with{" "}
+							AI engineer with{" "}
 							<span className="font-medium tracking-wide text-fg-secondary">
 								6+ years of experience
 							</span>{" "}
-							building NestJS systems, distributed APIs, and agentic AI.
+							building LLM agents, MCP integrations, RAG systems, and production backends.
 						</h2>
 					</div>
 
@@ -75,7 +75,7 @@ export default function Home() {
 					>
 						<div className="flex flex-wrap items-center justify-center gap-3 sm:gap-4">
 							<Link
-								href="https://drive.google.com/file/d/1bpUmUvd4opalPVmliYpRX-5mJmaCAYwV/view"
+								href="https://drive.google.com/file/d/1A_CwgDg1mmcPkVP_yDdtY6aOoICK39TW/view"
 								target="_blank"
 								rel="noopener noreferrer"
 								className={heroCtaOutlineClass}

@@ -1,5 +1,10 @@
 const tools = [
 	{
+		name: "Node.js",
+		icon: "https://cdn.simpleicons.org/nodedotjs",
+		link: "https://nodejs.org/",
+	},
+	{
 		name: "NPM",
 		icon: "https://cdn.simpleicons.org/npm",
 		link: "https://www.npmjs.com/",
@@ -8,11 +13,6 @@ const tools = [
 		name: "PNPM",
 		icon: "https://cdn.simpleicons.org/pnpm",
 		link: "https://pnpm.io/",
-	},
-	{
-		name: "Node.js",
-		icon: "https://cdn.simpleicons.org/nodedotjs",
-		link: "https://nodejs.org/",
 	},
 	{
 		name: "NestJS",
@@ -30,29 +30,9 @@ const tools = [
 		link: "https://fastapi.tiangolo.com/",
 	},
 	{
-		name: "LangChain",
-		icon: "https://cdn.simpleicons.org/langchain",
-		link: "https://www.langchain.com/",
-	},
-	{
-		name: "LangGraph",
-		icon: "https://api.iconify.design/simple-icons/langgraph.svg",
-		link: "https://www.langchain.com/langgraph",
-	},
-	{
-		name: "Ollama",
-		icon: "https://cdn.simpleicons.org/ollama",
-		link: "https://ollama.ai/",
-	},
-	{
-		name: "Nodemon",
-		icon: "https://cdn.simpleicons.org/nodemon",
-		link: "https://nodemon.io/",
-	},
-	{
-		name: "ESLint",
-		icon: "https://cdn.simpleicons.org/eslint",
-		link: "https://eslint.org/",
+		name: "TypeORM",
+		icon: "https://cdn.simpleicons.org/typeorm",
+		link: "https://typeorm.io/",
 	},
 	{
 		name: "Swagger",
@@ -65,19 +45,69 @@ const tools = [
 		link: "https://jwt.io/",
 	},
 	{
-		name: "TypeORM",
-		icon: "https://cdn.simpleicons.org/typeorm",
-		link: "https://typeorm.io/",
+		name: "Nodemon",
+		icon: "https://cdn.simpleicons.org/nodemon",
+		link: "https://nodemon.io/",
 	},
 	{
-		name: "MySQL",
-		icon: "https://cdn.simpleicons.org/mysql",
-		link: "https://www.mysql.com/",
+		name: "ESLint",
+		icon: "https://cdn.simpleicons.org/eslint",
+		link: "https://eslint.org/",
+	},
+	{
+		name: "LangChain",
+		icon: "https://cdn.simpleicons.org/langchain",
+		link: "https://www.langchain.com/",
+	},
+	{
+		name: "LangGraph",
+		icon: "https://api.iconify.design/simple-icons/langgraph.svg",
+		link: "https://www.langchain.com/langgraph",
+	},
+	{
+		name: "MCP",
+		icon: "https://api.iconify.design/simple-icons/modelcontextprotocol.svg",
+		link: "https://modelcontextprotocol.io/",
+	},
+	{
+		name: "OpenAI",
+		icon: "https://api.iconify.design/simple-icons/openai.svg",
+		link: "https://platform.openai.com/",
+	},
+	{
+		name: "Hugging Face",
+		icon: "https://cdn.simpleicons.org/huggingface",
+		link: "https://huggingface.co/",
+	},
+	{
+		name: "Ollama",
+		icon: "https://cdn.simpleicons.org/ollama",
+		link: "https://ollama.ai/",
 	},
 	{
 		name: "PostgreSQL",
 		icon: "https://cdn.simpleicons.org/postgresql",
 		link: "https://www.postgresql.org/",
+	},
+	{
+		name: "pgvector",
+		icon: "https://api.iconify.design/mdi/vector-triangle.svg",
+		link: "https://github.com/pgvector/pgvector",
+	},
+	{
+		name: "Qdrant",
+		icon: "https://qdrant.tech/favicon.ico",
+		link: "https://qdrant.tech/",
+	},
+	{
+		name: "Chroma",
+		icon: "https://api.iconify.design/mdi/vector-polyline.svg",
+		link: "https://www.trychroma.com/",
+	},
+	{
+		name: "MySQL",
+		icon: "https://cdn.simpleicons.org/mysql",
+		link: "https://www.mysql.com/",
 	},
 	{
 		name: "MongoDB",
@@ -90,19 +120,9 @@ const tools = [
 		link: "https://aws.amazon.com/dynamodb/",
 	},
 	{
-		name: "Qdrant",
-		icon: "https://qdrant.tech/favicon.ico",
-		link: "https://qdrant.tech/",
-	},
-	{
 		name: "Redis",
 		icon: "https://cdn.simpleicons.org/redis",
 		link: "https://redis.io/",
-	},
-	{
-		name: "RabbitMQ",
-		icon: "https://cdn.simpleicons.org/rabbitmq",
-		link: "https://www.rabbitmq.com/",
 	},
 	{
 		name: "Apache Kafka",
@@ -110,19 +130,24 @@ const tools = [
 		link: "https://kafka.apache.org/",
 	},
 	{
+		name: "RabbitMQ",
+		icon: "https://cdn.simpleicons.org/rabbitmq",
+		link: "https://www.rabbitmq.com/",
+	},
+	{
 		name: "Webhooks",
 		icon: "https://api.iconify.design/mdi/webhook.svg",
 		link: "https://webhooks.fyi/",
 	},
 	{
-		name: "WebRTC",
-		icon: "https://cdn.simpleicons.org/webrtc",
-		link: "https://webrtc.org/",
-	},
-	{
 		name: "WebSockets",
 		icon: "https://cdn.simpleicons.org/socketdotio",
 		link: "https://websockets.org/",
+	},
+	{
+		name: "WebRTC",
+		icon: "https://cdn.simpleicons.org/webrtc",
+		link: "https://webrtc.org/",
 	},
 	{
 		name: "gRPC",
@@ -170,14 +195,14 @@ const tools = [
 		link: "https://nx.dev/",
 	},
 	{
-		name: "Firebase",
-		icon: "https://cdn.simpleicons.org/firebase",
-		link: "https://firebase.google.com/",
-	},
-	{
 		name: "AWS",
 		icon: "https://api.iconify.design/simple-icons/amazonaws.svg",
 		link: "https://aws.amazon.com/",
+	},
+	{
+		name: "Firebase",
+		icon: "https://cdn.simpleicons.org/firebase",
+		link: "https://firebase.google.com/",
 	},
 	{
 		name: "DigitalOcean",
