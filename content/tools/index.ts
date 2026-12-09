@@ -45,6 +45,31 @@ const tools = [
 		link: "https://ollama.ai/",
 	},
 	{
+		name: "MCP",
+		icon: "https://api.iconify.design/simple-icons/modelcontextprotocol.svg",
+		link: "https://modelcontextprotocol.io/",
+	},
+	{
+		name: "OpenAI",
+		icon: "https://api.iconify.design/simple-icons/openai.svg",
+		link: "https://platform.openai.com/",
+	},
+	{
+		name: "Hugging Face",
+		icon: "https://cdn.simpleicons.org/huggingface",
+		link: "https://huggingface.co/",
+	},
+	{
+		name: "Chroma",
+		icon: "https://api.iconify.design/mdi/vector-polyline.svg",
+		link: "https://www.trychroma.com/",
+	},
+	{
+		name: "pgvector",
+		icon: "https://api.iconify.design/mdi/vector-triangle.svg",
+		link: "https://github.com/pgvector/pgvector",
+	},
+	{
 		name: "Nodemon",
 		icon: "https://cdn.simpleicons.org/nodemon",
 		link: "https://nodemon.io/",
